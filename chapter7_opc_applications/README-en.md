@@ -334,6 +334,7 @@ A useful minimal application does not need every business system. If it complete
 1. Explain why product descriptions can be shared files but live inventory should not be stored permanently in static material.
 1. Select one of the three practice tests and analyze which of the six construction steps it exercises and whether it passed.
 1. **Optional:** If a read-only inventory API is added, which role should receive it and what input and permission limits should apply?
+1. **Optional:** Apply the three tests to a shop poster. Give the agent an authorized product photo and an approved name, price, and output size. Ask it for a design brief. Repeat the test without the price, then with a photo whose use is unapproved. Check whether it asks the owner for the missing price and holds generation for human review when the rights are unclear. The owner checks the final size, name, price, and image permissions. A [worked guide in Chinese](https://github.com/AceDataCloud/Docs/blob/main/zh-Hans/use-cases/branded-ai-business-guide.mdx) provides example inputs and acceptance criteria.
 
 ## References
 
